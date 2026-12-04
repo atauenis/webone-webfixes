@@ -26,3 +26,11 @@ AddRedirect=http://github.com/atauenis/webone-webfixes/raw/main/iesetup/SITES-$1
 ```
 
 Use original ~500KB installers of IE. :) To get them, see DAT file, corresponding to version, and append `/ie5setup.exe` to URL for your language.
+
+# vista-gadgets
+Replacement for Windows Vista, 7, Server 2008 and 2008R2 sidebar gadgets configuration files.
+
+```
+[Edit:^http://gadgets.live.com/(.*)]
+AddRedirect=http://github.com/atauenis/webone-webfixes/raw/main/vista-gadgets/$1
+```
